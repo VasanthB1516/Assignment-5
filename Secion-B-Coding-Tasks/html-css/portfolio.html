@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="html-root">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Vasanth B | Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="body-wrapper">
+
+    <div class="layout-container">
+
+        <aside class="sidebar-container" id="sidebar">
+            <h2 class="logo-text">Vasanth B</h2>
+
+            <nav class="navigation-wrapper">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link-item">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link-item">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link-item">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link-item">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link-item">Contact</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-wrapper">
+
+            <div class="hamburger-icon" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <section id="home" class="hero-section">
+                <div class="hero-left-content">
+                    <h1>Hi, I'm <span>Vasanth B</span></h1>
+                    <h3 class="role-text">MERN Stack Developer</h3>
+                    <p>
+                        I design and build products that deliver real impact.
+                    </p>
+                    <a href="#projects" class="primary-btn">View Projects</a>
+                </div>
+
+                <div class="hero-right-content">
+                    <img src="./images/4884785.jpg" alt="Profile Image">
+                </div>
+            </section>
+
+            <section id="about" class="card-wrapper">
+                <h2>About Me</h2>
+                <p>
+                    "I specialize in the MERN ecosystem, focusing on building applications that are not just functional,
+                    but scalable and secure. From architecting RESTful APIs and optimizing database schemas to
+                    developing reusable React components, I am passionate about every stage of the development
+                    lifecycle. I believe in writing clean, maintainable code and staying at the forefront of modern web
+                    standards like TypeScript and Next.js."
+                </p>
+            </section>
+
+            <section id="skills" class="card-wrapper">
+                <h2>Skills</h2>
+
+                <div class="skills-wrapper">
+                    <div class="skill-item"><span class="badge-item">Frontend</span> HTML5</div>
+                    <div class="skill-item"><span class="badge-item">Frontend</span> CSS3</div>
+                    <div class="skill-item"><span class="badge-item">Frontend</span> JavaScript</div>
+                    <div class="skill-item"><span class="badge-item">Library</span> React</div>
+                    <div class="skill-item"><span class="badge-item">Backend</span> Node.js</div>
+                </div>
+            </section>
+
+            <section id="projects" class="card-wrapper">
+                <h2>Projects</h2>
+
+                <div class="projects-wrapper">
+
+                    <div class="project-card">
+                        <img src="./images/spotify.png" alt="Spotify-Dashboard">
+                        <div class="project-content-wrapper">
+                            <h3>Spotify Clone</h3>
+                            <p>A fully Static Spotify Web Player UI clone built using HTML5 and CSS3.</p>
+                            <a href="https://github.com/VasanthB1516/Assignment-1" target="_blank"
+                                class="project-btn-wrapper">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="./images/netflix copy.png" alt="Netflix-Dashboard">
+                        <div class="project-content-wrapper">
+                            <h3>Netflix Clone</h3>
+                            <p>Netflix India homepage clone built with semantic HTML and modern CSS.</p>
+                            <a href="https://github.com/VasanthB1516/Assignment-2" target="_blank"
+                                class="project-btn-wrapper">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="./images/nobroker.png" alt="NoBroker-Dashboard">
+                        <div class="project-content-wrapper">
+                            <h3>NoBroker Clone</h3>
+                            <p>This project is a fully static front-end replica of the NoBroker homepage built using
+                                HTML5 and CSS3.</p>
+                            <a href="https://github.com/VasanthB1516/Assignment-3" target="_blank"
+                                class="project-btn-wrapper">View Project</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="contact" class="card-wrapper contact-wrapper">
+                <h2>Contact Me</h2>
+
+                <form class="contact-form-wrapper">
+                    <input type="text" class="input-field" placeholder="Your Name" required>
+                    <input type="email" class="input-field" placeholder="Your Email" required>
+                    <textarea class="textarea-field" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="primary-btn">Send Message</button>
+                </form>
+            </section>
+
+            <footer class="footer-wrapper">
+                <div class="footer-content-wrapper">
+                    <p class="footer-text-wrapper">© 2026 Vasanth B. All rights reserved.</p>
+
+                    <div class="social-icons-wrapper">
+                        <a href="https://github.com/VasanthB1516" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="www.linkedin.com/in/vasanth-b-66b022236" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:bvasi277@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const sidebar = document.querySelector(".sidebar-container");
+
+        hamburger.addEventListener("click", () => {
+            sidebar.classList.toggle("active");
+        });
+
+        document.addEventListener("click", (e) => {
+            if (window.innerWidth <= 768) {
+                if (!sidebar.contains(e.target) && !hamburger.contains(e.target)) {
+                    sidebar.classList.remove("active");
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
